@@ -4,65 +4,39 @@
 
 ## Overview
 
-Served as **one of two primary points of contact** for a recurring business intelligence dashboard used to monitor performance across **50+ offices**.
+Served as **one of two primary points of contact** for a business intelligence dashboard used to monitor performance across **50+ offices**.
 
-The dashboard incorporated approximately **13 months of historical metrics** and served as a central source of performance information for leadership and operational stakeholders.
+Managed and enhanced **rolling 13 months of historical reporting**, while also helping shape the report structure, data architecture, and development of new reporting components.
 
 ## Role & Responsibilities
 
-- Served as one of two primary **points of contact** for dashboard questions, enhancements, and reporting requirements
-- Led numerous dashboard changes and improvements based on evolving business needs
-- Helped define the **structure and organization of the report**, including determining how metrics and information should be presented across different tabs
-- Inherited existing dashboard components, evaluating and improving their underlying structure, logic, and usability
-- Built new dashboard tabs and reporting components **from the ground up**
-- Worked with stakeholders to translate business questions into reporting requirements and measurable metrics
-- Evaluated how changes to data structures and reporting logic would affect existing metrics and downstream reporting
-- Vetted data sources and reporting logic to establish a reliable **source of truth**
-- Validated historical and current results before implementing reporting changes
+- Served as one of two primary points of contact for dashboard enhancements, reporting questions, and business requirements
+- Led changes to existing dashboard tabs and **built new reporting sections from scratch**
+- Helped determine how data should be structured and organized across the report to support both operational and leadership needs
+- Vetted competing data sources, investigated discrepancies, and established reliable **sources of truth** for key metrics
+- Validated reporting logic and assessed the downstream impact of structural or metric changes
+- Designed and implemented a system for **offices and leadership to enter performance goals**, creating a consistent framework for goal tracking
+- Integrated goals into reporting to allow stakeholders to compare **actual financial performance against targets**
+- Worked with stakeholders to translate business needs into reporting requirements and measurable KPIs
 
-## Data Structuring & Report Design
+## Data & Reporting
 
-A key part of the role was determining **how the underlying data should be structured to support reporting needs**.
+A key focus was creating reporting that connected **actual performance with business goals**.
 
-This included evaluating existing report structures, improving inherited components, and designing new reporting sections from scratch.
+The dashboard combined historical financial performance with user-entered targets, allowing leadership and offices to quickly evaluate:
 
-Considerations included:
+**Actuals → Goals → Variance → Performance**
 
-- Which metrics should be grouped together
-- How data should flow into different report sections
-- How tables and sources should relate to one another
-- How historical and current metrics should be represented
-- How changes to the underlying structure could affect existing reporting
-- How to organize the dashboard so stakeholders could quickly find and interpret relevant information
-
-This work required balancing **data structure, reporting logic, usability, and business requirements**.
-
-## Data Governance & Source of Truth
-
-A significant component of the role involved **vetting data sources and establishing trusted definitions for key metrics**.
-
-When multiple sources produced different results, I investigated the underlying data, calculations, and business definitions to determine why the results differed.
-
-This included:
-
-- Comparing data across multiple sources
-- Validating calculations against underlying records
-- Investigating discrepancies
-- Establishing consistent metric definitions
-- Reviewing reporting logic
-- Determining the appropriate source for each metric
-- Evaluating the downstream impact of reporting changes
-
-This helped establish a more reliable **source of truth** for recurring performance reporting.
+The reporting structure was designed to make performance gaps visible while maintaining consistent metric definitions and data sources across the organization.
 
 ## Business Impact
 
-The dashboard provided leadership and operational teams with a centralized and consistent view of performance across **50+ offices**.
+The dashboard provided leadership and operational teams with a centralized view of financial and performance metrics across **50+ offices**.
 
-By contributing to report architecture, improving inherited components, building new sections, and establishing trusted data definitions, I helped improve confidence in reported metrics and provided stakeholders with more consistent information for decision-making.
+The addition of goal tracking enabled stakeholders to move beyond simply reviewing historical results and instead evaluate **actual performance against defined targets**, supporting more proactive performance management and decision-making.
 
 ## Skills
 
-`SQL` · `Power BI` · `Excel` · `Data Modeling` · `Data Structuring` · `Data Governance` · `KPI Reporting` · `Data Validation` · `Dashboarding` · `Stakeholder Management` · `Requirements Analysis`
+`SQL` · `Power BI` · `Excel` · `Data Modeling` · `Data Structuring` · `Data Governance` · `KPI Reporting` · `Data Validation` · `Dashboarding` · `Requirements Analysis` · `Stakeholder Management`
 
 > **Confidentiality:** This project is based on professional experience. Proprietary company data, internal dashboards, and internal systems are not included.
