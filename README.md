@@ -1,4 +1,4 @@
-# Daily Dashboard
+# Daily Dashboard & Goal Tracking
 
 ### Business Intelligence · SQL · Power BI · Data Modeling · Data Governance
 
